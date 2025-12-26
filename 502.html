@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>502 - Bad Gateway</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="bgfx"></div>
+
+  <div class="wrap">
+    <section class="card">
+      <div class="inner">
+        <div class="top">
+          <div class="badge"><span class="dot"></span> Incident réseau / proxy</div>
+          <div class="badge">Gateway</div>
+        </div>
+
+        <h1 class="code">502</h1>
+        <div class="title">Passerelle invalide</div>
+        <p class="desc">
+          Le serveur a reçu une réponse invalide d’un service amont (reverse proxy / backend).
+          Veuillez réessayer dans quelques instants.
+        </p>
+
+        <div class="hr"></div>
+
+        <div class="actions">
+          <a class="btn primary" href="/">Retour à l’accueil</a>
+          <a class="btn" href="javascript:location.reload()">Rafraîchir</a>
+        </div>
+
+        <div class="meta">
+          <span class="pill">Code: 502</span>
+          <span class="pill">Cause fréquente: backend down</span>
+          <span class="pill">Action: retry / check upstream</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <div class="logo"><img src="./img/benclub.png" alt="Ben Club"></div>
+    <div class="logo"><img src="./img/sin2p.png" alt="SIN2P"></div>
+  </footer>
+</body>
+</html>
